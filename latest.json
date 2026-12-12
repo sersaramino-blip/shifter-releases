@@ -1,0 +1,9 @@
+{
+  "versionCode": 2,
+  "versionName": "1.2",
+  "downloadUrl": "https://github.com/sersaramino-blip/shifter-releases/raw/main/Shifter.apk",
+  "notes": {
+    "ar": "النسخة الأولى من Shifter"
+  },
+  "mandatory": false
+}
